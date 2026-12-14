@@ -1,8 +1,0 @@
-{
-  "updateEnabled": false,
-  "version": "1.0",
-  "title": "Update Available",
-  "message": "A new version is available. Please download the latest update from our Telegram bot.",
-  "telegramChannelUrl": "https:\/\/t.me\/gotask_store_bot",
-  "updatedAt": "2026-12-14T11:34:48Z"
-}
