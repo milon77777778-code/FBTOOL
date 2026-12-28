@@ -1,8 +1,8 @@
 {
-  "updateEnabled": true,
+  "updateEnabled": false,
   "version": "1.0",
   "title": "Update Available",
   "message": "A new version is available. Please download the latest update from our Telegram bot.",
   "telegramChannelUrl": "https:\/\/t.me\/rsmarketin",
-  "updatedAt": "2026-12-28T10:00:58Z"
+  "updatedAt": "2026-12-28T10:05:31Z"
 }
